@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Helvetica,Arial,sans-serif" role="img"><title>Where the gear reduction happens</title><desc>Tooth counts from the AXI-1543 and the portal axle parts</desc><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="900" height="400" rx="10" fill="#f8fafc"/>
+<text x="24" y="34" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">Where the gear reduction happens</text>
+<rect x="24" y="70" width="200" height="150" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<rect x="24" y="70" width="200" height="38" rx="8" fill="#bfdbfe" stroke="#64748b" stroke-width="1.5"/>
+<text x="124" y="95" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700">Pinion to spur</text>
+<text x="124" y="142" font-size="18" fill="#0f172a" text-anchor="middle" font-weight="700">14T &gt; 36T</text>
+<text x="124" y="172" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="400">2.571:1</text>
+<text x="124" y="202" font-size="13" fill="#475569" text-anchor="middle" font-weight="400">so far 2.57:1</text>
+<rect x="241" y="70" width="200" height="150" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<rect x="241" y="70" width="200" height="38" rx="8" fill="#ddd6fe" stroke="#64748b" stroke-width="1.5"/>
+<text x="341" y="95" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700">Gearbox</text>
+<text x="341" y="142" font-size="18" fill="#0f172a" text-anchor="middle" font-weight="700">22T &gt; 54T</text>
+<text x="341" y="172" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="400">2.455:1</text>
+<text x="341" y="202" font-size="13" fill="#475569" text-anchor="middle" font-weight="400">so far 6.31:1</text>
+<rect x="458" y="70" width="200" height="150" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<rect x="458" y="70" width="200" height="38" rx="8" fill="#bbf7d0" stroke="#64748b" stroke-width="1.5"/>
+<text x="558" y="95" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700">Ring and pinion</text>
+<text x="558" y="142" font-size="18" fill="#0f172a" text-anchor="middle" font-weight="700">8T &gt; 30T</text>
+<text x="558" y="172" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="400">3.750:1</text>
+<text x="558" y="202" font-size="13" fill="#475569" text-anchor="middle" font-weight="400">so far 23.67:1</text>
+<rect x="675" y="70" width="200" height="150" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<rect x="675" y="70" width="200" height="38" rx="8" fill="#fde68a" stroke="#64748b" stroke-width="1.5"/>
+<text x="775" y="95" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700">Portal box</text>
+<text x="775" y="142" font-size="18" fill="#0f172a" text-anchor="middle" font-weight="700">12T &gt; 23T</text>
+<text x="775" y="172" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="400">1.917:1</text>
+<text x="775" y="202" font-size="13" fill="#475569" text-anchor="middle" font-weight="400">so far 45.37:1</text>
+<rect x="24" y="246" width="851" height="48" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="1.5"/>
+<text x="450" y="276" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">AXI-1543 total 45.37:1.  Every Capra axle: 3.750 x 1.917 = 7.19:1</text>
+<text x="24" y="326" font-size="12.5" fill="#475569" text-anchor="start" font-weight="400">The last gear stage sits inside each wheel hub, so the driveshafts and universals carry less twist than on a straight axle.</text>
+<text x="24" y="346" font-size="12.5" fill="#475569" text-anchor="start" font-weight="400">The portal gears also lift the axle tube above the wheel centre, which gives the ground clearance.</text>
+<text x="24" y="366" font-size="12.5" fill="#475569" text-anchor="start" font-weight="400">Older Capras share the axle but have different gearbox gears. See the gearing guide.</text>
+</svg>

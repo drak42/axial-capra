@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="Helvetica,Arial,sans-serif" role="img"><title>Capra layout (seen from above)</title><desc>Front at the left. Steering servo on the front axle, battery behind it, gearbox and motor in the middle, ESC and receiver towards the back</desc><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="900" height="440" rx="10" fill="#f8fafc"/>
+<text x="24" y="34" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">Capra layout (seen from above)</text>
+<line x1="182" y1="243" x2="400" y2="243" stroke="#0f172a" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="500" y1="272" x2="678" y2="250" stroke="#0f172a" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="119.0" y="83.0" width="62" height="34" rx="8" fill="#475569" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="150" y1="235" x2="150" y2="117.0" stroke="#64748b" stroke-width="3"/>
+<rect x="119.0" y="353.0" width="62" height="34" rx="8" fill="#475569" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="150" y1="235" x2="150" y2="353.0" stroke="#64748b" stroke-width="3"/>
+<rect x="679.0" y="83.0" width="62" height="34" rx="8" fill="#475569" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="710" y1="235" x2="710" y2="117.0" stroke="#64748b" stroke-width="3"/>
+<rect x="679.0" y="353.0" width="62" height="34" rx="8" fill="#475569" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="710" y1="235" x2="710" y2="353.0" stroke="#64748b" stroke-width="3"/>
+<rect x="166" y="150" width="52" height="60" rx="4" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+<text x="192.0" y="177.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Steer</text>
+<text x="192.0" y="193.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">servo</text>
+<rect x="118" y="212" width="64" height="60" rx="4" fill="#fde68a" stroke="#334155" stroke-width="1.5"/>
+<text x="150.0" y="239.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Front</text>
+<text x="150.0" y="255.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">axle</text>
+<rect x="240" y="190" width="96" height="92" rx="4" fill="#bbf7d0" stroke="#334155" stroke-width="1.5"/>
+<text x="288.0" y="233.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Battery</text>
+<text x="288.0" y="249.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">tray</text>
+<rect x="400" y="206" width="100" height="74" rx="4" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+<text x="450.0" y="240.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Dig</text>
+<text x="450.0" y="256.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">gearbox</text>
+<rect x="400" y="150" width="100" height="48" rx="4" fill="#fecaca" stroke="#334155" stroke-width="1.5"/>
+<text x="450.0" y="179.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Motor</text>
+<rect x="400" y="288" width="100" height="40" rx="4" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+<text x="450.0" y="313.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Dig servo</text>
+<rect x="520" y="150" width="90" height="44" rx="4" fill="#ddd6fe" stroke="#334155" stroke-width="1.5"/>
+<text x="565.0" y="177.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">ESC</text>
+<rect x="560" y="206" width="86" height="58" rx="4" fill="#ddd6fe" stroke="#334155" stroke-width="1.5"/>
+<text x="603.0" y="232.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Receiver</text>
+<text x="603.0" y="248.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">box</text>
+<rect x="678" y="192" width="64" height="86" rx="4" fill="#fde68a" stroke="#334155" stroke-width="1.5"/>
+<text x="710.0" y="232.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Rear</text>
+<text x="710.0" y="248.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">axle</text>
+<text x="24" y="410" font-size="12.5" fill="#475569" text-anchor="start" font-weight="400">Front on the left, so the buggy’s left side is at the bottom. Dashed lines: driveshafts. Drawn from the 2019 RTR manual; not to scale.</text>
+<text x="24" y="428" font-size="12.5" fill="#475569" text-anchor="start" font-weight="400">4WS versions add a second servo on the rear axle. The AXI-1543 moves the receiver to the left side.</text>
+</svg>

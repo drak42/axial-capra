@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 336" width="900" height="336" font-family="Helvetica,Arial,sans-serif" role="img"><title>Three ways to build a Capra</title><desc>Suggested upgrade order for basic, dig and four wheel steering builds</desc><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="900" height="336" rx="10" fill="#f8fafc"/>
+<text x="24" y="34" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">Three ways to build a Capra</text>
+<rect x="24.0" y="56" width="274.6666666666667" height="234" rx="8" fill="#bbf7d0" stroke="#64748b" stroke-width="1.5"/>
+<text x="161.33333333333334" y="84" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">Better basic crawler</text>
+<text x="161.33333333333334" y="116" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Thread lock every driveshaft screw</text>
+<text x="161.33333333333334" y="146" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Soft purple springs, AXI233004</text>
+<text x="161.33333333333334" y="176" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Stronger steering servo</text>
+<text x="161.33333333333334" y="206" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Brass portal covers, front first</text>
+<text x="161.33333333333334" y="236" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Softer tyres and tuned foams</text>
+<text x="161.33333333333334" y="266" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Two-channel radio is enough</text>
+<rect x="312.6666666666667" y="56" width="274.6666666666667" height="234" rx="8" fill="#bfdbfe" stroke="#64748b" stroke-width="1.5"/>
+<text x="450.0" y="84" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">Dig</text>
+<text x="450.0" y="116" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Micro servo and dig parts</text>
+<text x="450.0" y="146" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Three-channel radio</text>
+<text x="450.0" y="176" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Set the fork travel by hand first</text>
+<text x="450.0" y="206" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Release under light throttle</text>
+<text x="450.0" y="236" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Front overdrive gears</text>
+<text x="450.0" y="266" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Spare slipper pads</text>
+<rect x="601.3333333333334" y="56" width="274.6666666666667" height="234" rx="8" fill="#ddd6fe" stroke="#64748b" stroke-width="1.5"/>
+<text x="738.6666666666667" y="84" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">Four-wheel steering</text>
+<text x="738.6666666666667" y="116" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Rear steering housing, AXI232004</text>
+<text x="738.6666666666667" y="146" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Universals AXI232009, knuckles</text>
+<text x="738.6666666666667" y="176" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Second servo and steering links</text>
+<text x="738.6666666666667" y="206" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">4 channels to keep dig as well</text>
+<text x="738.6666666666667" y="236" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">4WS cage where it rubs</text>
+<text x="738.6666666666667" y="266" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Check rear shaft clearance</text>
+<text x="24" y="318" font-size="12.5" fill="#475569" text-anchor="start" font-weight="400">Work down a column. Drive the buggy between steps.</text>
+</svg>
